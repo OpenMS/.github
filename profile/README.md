@@ -22,7 +22,7 @@ Here's how to get started:
 
 | Repository | Status |
 | ------------- | ------------- |
-| OpenMS | [![Nightly ](https://github.com/OpenMS/OpenMS/actions/workflows/openms_ci_matrix_full.yml/badge.svg?branch=nightly)](https://github.com/OpenMS/OpenMS/actions/workflows/openms_ci_matrix_full.yml?query=branch%3Anightly)<br>[![workflow](https://github.com/OpenMS/OpenMS/actions/workflows/containerdeploy.yml/badge.svg?branch=nightly)](https://github.com/OpenMS/OpenMS/actions/workflows/containerdeploy.yml)|
+| OpenMS | [![Nightly ](https://github.com/OpenMS/OpenMS/actions/workflows/test.yml/badge.svg?branch=develop&event=workflow_dispatch)](https://github.com/OpenMS/OpenMS/actions/workflows/test.yml?query=branch%3Adevelop+event%3Aworkflow_dispatch)<br>[![workflow](https://github.com/OpenMS/OpenMS/actions/workflows/containerdeploy.yml/badge.svg?branch=nightly)](https://github.com/OpenMS/OpenMS/actions/workflows/containerdeploy.yml)|
 | pyOpenMS | [![pyOpenMS Wheels](https://github.com/OpenMS/OpenMS/actions/workflows/pyopenms-wheels-cibuildwheel.yml/badge.svg?branch=nightly)](https://github.com/OpenMS/OpenMS/actions/workflows/pyopenms-wheels-cibuildwheel.yml?query=branch%3Anightly)|
 | Documentation | [![Documentation Validation](https://github.com/OpenMS/OpenMS/actions/workflows/doc-validate.yml/badge.svg)](https://github.com/OpenMS/OpenMS/actions/workflows/doc-validate.yml)|
 | openms.de | [![Netlify Status](https://api.netlify.com/api/v1/badges/27d12e04-2f3d-4b06-b08c-106244fd37e2/deploy-status)](https://app.netlify.com/sites/openms/deploys) |
